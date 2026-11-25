@@ -224,7 +224,7 @@ hr {
 }
 
 .apps li:last-child {
-  border-bottom: 1px solid var(--line);
+  padding-bottom: 1.25rem;
 }
 
 .apps .name {
